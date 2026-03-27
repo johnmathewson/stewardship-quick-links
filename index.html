@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Links - Stewardship Asset Group</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Inter, system-ui, -apple-system, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 60px 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-image:
+                radial-gradient(ellipse at 20% 0%, rgba(56, 89, 120, 0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 100%, rgba(80, 60, 120, 0.08) 0%, transparent 60%);
+        }
+        header { text-align: center; margin-bottom: 48px; }
+        h1 { font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; color: #fff; }
+        .subtitle { font-size: 0.78rem; color: #556; margin-top: 6px; font-weight: 400; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            max-width: 720px;
+            width: 100%;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 14px;
+            overflow: hidden;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+        }
+        .card:hover {
+            border-color: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05);
+            transform: translateY(-1px);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 16px 14px;
+        }
+        .icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .icon svg {
+            width: 15px;
+            height: 15px;
+            fill: none;
+            stroke: #556;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            transition: stroke 0.3s;
+        }
+        .card:hover .icon svg { stroke: #889; }
+        .card-title { font-size: 0.82rem; font-weight: 500; color: #bbc; }
+        .card-links { padding: 0 0 6px; }
+        .card-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 9px 16px 9px 58px;
+            text-decoration: none;
+            color: inherit;
+            transition: background 0.2s;
+        }
+        .card-link:hover { background: rgba(255, 255, 255, 0.03); }
+        .card-link-name { font-size: 0.78rem; font-weight: 400; color: #889; }
+        .card-link:hover .card-link-name { color: #bbc; }
+        .card-link-url { font-size: 0.62rem; color: rgba(255, 255, 255, 0.15); margin-top: 1px; }
+        .link-divider { height: 1px; background: rgba(255, 255, 255, 0.04); margin: 0 16px 0 58px; }
+        .arrow {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.1);
+            transition: transform 0.2s, color 0.2s;
+            flex-shrink: 0;
+        }
+        .card-link:hover .arrow { color: rgba(255, 255, 255, 0.3); transform: translateX(2px); }
+        .card.single .card-header { padding: 16px; }
+        .card.single a.card-header {
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .card.single a.card-header:hover { background: rgba(255, 255, 255, 0.03); }
+        .card.single a.card-header:hover .card-title { color: #dde; }
+        .card.single a.card-header:hover .arrow { color: rgba(255, 255, 255, 0.3); transform: translateX(2px); }
+        .card.single .info { flex: 1; }
+        .card.single .card-url { font-size: 0.62rem; color: rgba(255, 255, 255, 0.15); margin-top: 1px; }
+        footer { margin-top: 48px; font-size: 0.65rem; color: rgba(255, 255, 255, 0.12); letter-spacing: 0.03em; }
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+            body { padding: 40px 16px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Quick Links</h1>
+        <div class="subtitle">Our Projects</div>
+    </header>
+
+    <div class="grid">
+
+        <!-- Stewardship Dashboards -->
+        <div class="card">
+            <div class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+                </div>
+                <div class="card-title">Stewardship Dashboards</div>
+            </div>
+            <div class="card-links">
+                <a href="https://strategy.stewardshipassetgroup.com" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Amanda's Dashboard</div>
+                        <div class="card-link-url">strategy.stewardshipassetgroup.com</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://ops.stewardshipassetgroup.com" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Tim's Dashboard</div>
+                        <div class="card-link-url">ops.stewardshipassetgroup.com</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://hub.stewardshipassetgroup.com" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">The Hub</div>
+                        <div class="card-link-url">hub.stewardshipassetgroup.com</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://stewardshipworkflow.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Stewardship Workflow</div>
+                        <div class="card-link-url">stewardshipworkflow.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Wild Wood's -->
+        <div class="card">
+            <div class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                </div>
+                <div class="card-title">Wild Wood's</div>
+            </div>
+            <div class="card-links">
+                <a href="https://wildwoods-crm.netlify.app/" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">CRM Dashboard</div>
+                        <div class="card-link-url">wildwoods-crm.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://wildwoods-crm.netlify.app/api/notes" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Notes</div>
+                        <div class="card-link-url">wildwoods-crm.netlify.app/api/notes</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://stewardship-quick-links.netlify.app/wildwoods-sales-summary.html" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Sales Summary</div>
+                        <div class="card-link-url">Pipeline analysis</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://stewardship-quick-links.netlify.app/wildwoods-notes-review.html" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Toni's Notes</div>
+                        <div class="card-link-url">Owner feedback</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://wildwoods-venue.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Venue</div>
+                        <div class="card-link-url">wildwoods-venue.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://wildwood-lead-dashboard.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Lead Dashboard</div>
+                        <div class="card-link-url">wildwood-lead-dashboard.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Shepherd / Prayer -->
+        <div class="card">
+            <div class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                </div>
+                <div class="card-title">Prayer Assessment</div>
+            </div>
+            <div class="card-links">
+                <a href="https://shepherd-prayer-assessment.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Prayer Assessment</div>
+                        <div class="card-link-url">shepherd-prayer-assessment.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://shepherd-prayer-assessment.netlify.app/dashboard" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Leader View Dashboard</div>
+                        <div class="card-link-url">shepherd-prayer-assessment.netlify.app/dashboard</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://shepherd-prayer-leader-view.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Prayer Leader View</div>
+                        <div class="card-link-url">shepherd-prayer-leader-view.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://shepherd-prayer-leader-dashboard.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Prayer Leader Dashboard</div>
+                        <div class="card-link-url">shepherd-prayer-leader-dashboard.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://prayer-profile-content-capture.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Prayer Profile Content Capture</div>
+                        <div class="card-link-url">prayer-profile-content-capture.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- NWI Prays -->
+        <div class="card">
+            <div class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <div class="card-title">NWI Prays</div>
+            </div>
+            <div class="card-links">
+                <a href="https://nwi-prays.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Prayer Assessment</div>
+                        <div class="card-link-url">nwi-prays.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://nwi-prays-leader-dashboard.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Leader Dashboard</div>
+                        <div class="card-link-url">nwi-prays-leader-dashboard.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- The Fold -->
+        <div class="card">
+            <div class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M18 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"></path><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                </div>
+                <div class="card-title">The Fold</div>
+            </div>
+            <div class="card-links">
+                <a href="https://thefoldnwi.com" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">The Fold Church</div>
+                        <div class="card-link-url">thefoldnwi.com</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://hub.thefoldnwi.com" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Student Hub</div>
+                        <div class="card-link-url">hub.thefoldnwi.com</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- 301 Center Street -->
+        <div class="card">
+            <div class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                </div>
+                <div class="card-title">301 Center Street</div>
+            </div>
+            <div class="card-links">
+                <a href="https://301centerstreet.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">301 Center Street</div>
+                        <div class="card-link-url">301centerstreet.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://301centersthistorical.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">301 Center St Historical</div>
+                        <div class="card-link-url">301centersthistorical.netlify.app</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Business Assessment -->
+        <div class="card single">
+            <a href="https://blueprint-ai-growth.netlify.app" target="_blank" rel="noopener" class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                </div>
+                <div class="info">
+                    <div class="card-title">Business Assessment</div>
+                    <div class="card-url">blueprint-ai-growth.netlify.app</div>
+                </div>
+                <div class="arrow">→</div>
+            </a>
+        </div>
+
+        <!-- Identity Tool -->
+        <div class="card single">
+            <a href="https://shepherd-identity-tool.netlify.app" target="_blank" rel="noopener" class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </div>
+                <div class="info">
+                    <div class="card-title">Identity Tool</div>
+                    <div class="card-url">shepherd-identity-tool.netlify.app</div>
+                </div>
+                <div class="arrow">→</div>
+            </a>
+        </div>
+
+        <!-- Shepherd Library -->
+        <div class="card single">
+            <a href="https://shepherd-sermon-library.netlify.app" target="_blank" rel="noopener" class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                </div>
+                <div class="info">
+                    <div class="card-title">Shepherd Library</div>
+                    <div class="card-url">shepherd-sermon-library.netlify.app</div>
+                </div>
+                <div class="arrow">→</div>
+            </a>
+        </div>
+
+        <!-- Books & Writing -->
+        <div class="card">
+            <div class="card-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                </div>
+                <div class="card-title">Books & Writing</div>
+            </div>
+            <div class="card-links">
+                <a href="https://oneness-story-prompts.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Oneness Story Prompts</div>
+                        <div class="card-link-url">John & Jo — Life After Affair</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+                <div class="link-divider"></div>
+                <a href="https://wholeness-story-prompts.netlify.app" target="_blank" rel="noopener" class="card-link">
+                    <div>
+                        <div class="card-link-name">Wholeness Story Prompts</div>
+                        <div class="card-link-url">John — A Journey of Growth</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>STEWARDSHIP ASSET GROUP</footer>
+</body>
+</html>
